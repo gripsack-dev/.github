@@ -1,38 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- gripsack org avatar (512x512): the traveler's bag with a config
-       file and a terminal chip peeking out. Catppuccin Mocha, dark
-       backdrop like rootledev's — legible on light and dark themes. -->
-  <rect x="16" y="16" width="480" height="480" rx="100" fill="#11111b"/>
-  <!-- ground shadow -->
-  <ellipse cx="256" cy="402" rx="140" ry="14" fill="#181825"/>
-  <!-- config file peeking (left) -->
-  <g transform="rotate(-10 192 192)">
-    <rect x="160" y="122" width="64" height="90" rx="8" fill="#1e1e2e" stroke="#585b70" stroke-width="3"/>
-    <rect x="172" y="144" width="32" height="8" rx="3" fill="#89b4fa"/>
-    <rect x="172" y="162" width="40" height="8" rx="3" fill="#94e2d5"/>
-    <rect x="172" y="180" width="26" height="8" rx="3" fill="#a6adc8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- Gripsack avatar, forest: the mark at 56% of a full-bleed square, safe for rounded and circular crops. -->
+  <rect width="500" height="500" fill="#1f3d31"/>
+  <g transform="translate(90 87.500) scale(5)">
+    <path d="M20 24V14a6 6 0 0 1 6-6h12a6 6 0 0 1 6 6v10" fill="none" stroke="#dcb591" stroke-width="6"/>
+    <path d="M20 24H8v32h12M44 24h12v32H44" fill="none" stroke="#a9d3b9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="26" y="34" width="12" height="12" rx="3" fill="#dcb591"/>
   </g>
-  <!-- terminal chip peeking (right); chevron as path — font-independent -->
-  <g transform="rotate(9 336 188)">
-    <rect x="304" y="114" width="66" height="82" rx="12" fill="#1e1e2e" stroke="#585b70" stroke-width="3"/>
-    <path d="M 318 136 L 333 149 L 318 162" stroke="#a6e3a1" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="340" y="136" width="13" height="23" rx="3" fill="#a6e3a1" opacity="0.65"/>
-  </g>
-  <!-- handle (drawn before the body so the bag overlaps its base) -->
-  <rect x="216" y="146" width="80" height="52" rx="20" fill="none" stroke="#c9906a" stroke-width="10"/>
-  <!-- bag body -->
-  <rect x="116" y="196" width="280" height="184" rx="36" fill="#fab387"/>
-  <!-- flap -->
-  <rect x="116" y="196" width="280" height="70" rx="34" fill="#d1946f"/>
-  <!-- straps -->
-  <rect x="172" y="186" width="18" height="92" rx="5" fill="#b87f5c"/>
-  <rect x="322" y="186" width="18" height="92" rx="5" fill="#b87f5c"/>
-  <!-- buckles -->
-  <rect x="167" y="222" width="28" height="20" rx="5" fill="none" stroke="#f9e2af" stroke-width="4.5"/>
-  <rect x="317" y="222" width="28" height="20" rx="5" fill="none" stroke="#f9e2af" stroke-width="4.5"/>
-  <!-- rivets -->
-  <circle cx="181" cy="268" r="4" fill="#f9e2af"/>
-  <circle cx="331" cy="268" r="4" fill="#f9e2af"/>
-  <!-- stitching -->
-  <path d="M 138 350 H 374" stroke="#b87f5c" stroke-width="4.5" stroke-dasharray="10 10" stroke-linecap="round"/>
 </svg>
